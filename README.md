@@ -1,16 +1,41 @@
-## Hi there 👋
+# Morning, I'm AzureFalcon51 🎸
 
-<!--
-**AzureFalcon51/AzureFalcon51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer. Keep calm and refactor.
 
-Here are some ideas to get you started:
+> Product engineer | Kotlin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** C & Linux, PHP, JavaScript & React, Perl, Python & pandas
+
+### Curious about
+
+- Linux
+- clean code
+
+### About me
+
+- 📍 Based in Colombia
+- ⚡ Enjoys space and electronics
+- 🌱 Learning Slovak and Greek
+- 🔭 Currently building a tiny web service
+
+### What I'm up to
+
+- 📚 Learning Zig and Kotlin
+- 🔨 Building a tool that scratches my own itch
+
+### Languages
+
+- Learning Norwegian
+
+### Away from the keyboard
+
+- Loves puzzles
+- Happiest with a coffee and a blank page
+
+### Random fact
+
+- ⚡ I debug better after coffee.
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
